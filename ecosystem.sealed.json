@@ -1,0 +1,8 @@
+{
+  "algorithm": "aes-256-gcm",
+  "repository": "eco-ai-code-review-gateway",
+  "iv": "ZWjuVkxSdyiUZaal",
+  "authTag": "iHbGLKLXDAdt9bm3QYC-IQ",
+  "ciphertext": "O_OEf70-snPY4DmVXAVCQz-BDTm1PGvLqTOJiiY-rtX9le5OFoVuo-iQ9mhCM0M-16JPZQe3U7uCBIyrewREhuJ-MDc9jN6HIiMrhsB53me1WpgIRDev_-M-s6Vc9oUuwzR9u7bawFK5Ww72o8-1peuJephTAFdVFDIJMcF0cAGGe0qUB7e-ffIyQTqO-m276tw57ElL788jwaue6tKayNn2BsI-Oe8jIX6znnl7Y0eI5W6jHvDcrLGRrBKAIoa98AB2UrVKD531LDU_1OdFR09Ju0Ba6zvfWm5eOwuNbgJWvclTy1twsbyd7WXsSqS2UKltUOFxpjts0dyLMA0Dwlhgs8RKEw9vJDY6kYdTUq9eLjZ4PAbdSgWfEat_us4JNy4HiXD1WDn1TgoTRIA-VLUKgLbo3tsIkeGO3Hwu6EEHKnUnXbKhnzttJpnTHhUuAjIU-pfaiB_Zh4ayxDHWyLcxg-0Cp38phMeEyHutvONnxTtBKgxM4XMwI3D2O3Zn_-Ebx5wtyBPwOgEeAZPtFtX8o1egOPFcLSyRgsFbBa0mxDPHFtXUFZFDMt6lfGufBVF0fXbLzpGxFrf131JhM1NqAhKtdze3fTZA_bUnMMBA3J6KL67Jr1uDfJ5II5GB1hJf7PfOGUYWmHZwfy_QdmEesrbUQTATlDMf3ZUy0KvmMkOHV0TsRemdLeeVHgL9jnnl5L6VqrzWvsEoSqmXNbwvhBZ2HnwKfCsyq9yC20qrUUVLwY79Q_87JefcghElqjDVrQ",
+  "encryptedAt": "2026-12-11T05:09:15.989Z"
+}
