@@ -1,5 +1,5 @@
 {
-  "name": "eco-ai-code-review-gateway",
+  "name": "@eco/ai-code-review-gateway",
   "private": true,
   "version": "1.0.0",
   "license": "MIT",
